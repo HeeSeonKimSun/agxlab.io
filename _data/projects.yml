@@ -2,6 +2,16 @@
 # Fields: title · start (YYYY-MM-DD, sort key) · period (display text) · status (ongoing | upcoming | completed)
 #         kind · partners · people (lab members involved) · description · url (optional) · draft: true (hides the entry)
 
+- title: LINK 2035 Screening at COEX
+  start: 2026-12-03
+  group: research
+  period: 2026
+  status: ongoing
+  kind: Concept video screening
+  partners: NEXEN Tire, COEX (Seoul)
+  people: Hee Seon Kim, Jeong Min Won, Chae Rin Kim, Weijie Lu
+  description: A one-minute film drawn from the LINK 2035 concept videos, screened on the media screens at COEX in Seoul.
+
 - title: European Union Erasmus+ Project 2026
   start: 2026-09-12
   group: research
