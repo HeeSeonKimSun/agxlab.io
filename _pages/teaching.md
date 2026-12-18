@@ -3,7 +3,7 @@ layout: page
 title: Teaching
 permalink: /teaching/
 description: Courses taught by the lab at Chung-Ang University.
-nav: true
+nav: false
 nav_order: 4
 ---
 
