@@ -10,10 +10,12 @@ nav_order: 1
 {% assign groups = "Faculty|Graduate Students|Undergraduate Research Assistants|Interns|Alumni" | split: "|" %}
 {% for g in groups %}
   {% assign ms = site.data.members | where: "group", g %}
-  {% if g == "Undergraduate Research Assistants" %}<div class="members-pair">{% endif %}
+  {% assign in_row = false %}
+  {% if g == "Undergraduate Research Assistants" or g == "Interns" or g == "Alumni" %}{% assign in_row = true %}{% endif %}
+  {% if g == "Undergraduate Research Assistants" %}<div class="members-row">{% endif %}
   {% if ms.size > 0 %}
-{% if g == "Undergraduate Research Assistants" or g == "Interns" %}<div class="members-pair-col">{% endif %}
-<h2 class="members-group">{{ g }}</h2>
+{% if in_row %}<div class="members-row-col{% if ms.size > 1 %} wide{% endif %}">{% endif %}
+<h2 class="members-group">{% if g == "Undergraduate Research Assistants" %}Research Assistants{% else %}{{ g }}{% endif %}</h2>
 {% if g == "Faculty" %}
   {% for m in ms %}
 <div class="faculty-row">
@@ -41,7 +43,7 @@ nav_order: 1
 </div>
   {% endfor %}
 {% else %}
-<div class="members-grid">
+<div class="members-grid{% if g == "Graduate Students" %} members-grad{% endif %}">
   {% for m in ms %}
   <div class="member">
     {% if m.image %}
@@ -59,9 +61,9 @@ nav_order: 1
   {% endfor %}
 </div>
 {% endif %}
-{% if g == "Undergraduate Research Assistants" or g == "Interns" %}</div>{% endif %}
+{% if in_row %}</div>{% endif %}
   {% endif %}
-  {% if g == "Interns" %}</div>{% endif %}
+  {% if g == "Alumni" %}</div>{% endif %}
 {% endfor %}
 
 ## Join Our Lab

@@ -188,16 +188,54 @@ footer {
   margin: 1.5rem 0 1rem;
 }
 
-// Two small groups side by side (Undergraduate Research Assistants | Interns)
-.members-pair {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 0 2rem;
+// Graduate students: three per row, last row centred
+.members-grid.members-grad {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 2rem 1.5rem;
 }
 
-@media (max-width: 575px) {
-  .members-pair {
-    grid-template-columns: 1fr;
+.members-grad .member {
+  flex: 0 0 calc((100% - 3rem) / 3);
+}
+
+// Small groups in one row: Research Assistants | Interns | Alumni (Alumni takes two cards)
+.members-row {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 0 1.5rem;
+}
+
+.members-row-col.wide {
+  grid-column: span 2;
+}
+
+.members-row .members-group {
+  font-size: 1.15rem;
+  white-space: nowrap;
+}
+
+.members-row .members-grid {
+  grid-template-columns: 1fr;
+  gap: 2rem 1.5rem;
+}
+
+.members-row-col.wide .members-grid {
+  grid-template-columns: repeat(2, 1fr);
+}
+
+#join-our-lab {
+  margin-top: 3rem;
+}
+
+@media (max-width: 767px) {
+  .members-grad .member {
+    flex-basis: calc((100% - 1.5rem) / 2);
+  }
+
+  .members-row {
+    grid-template-columns: 1fr 1fr;
   }
 }
 
