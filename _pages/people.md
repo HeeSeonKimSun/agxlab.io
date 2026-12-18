@@ -10,7 +10,9 @@ nav_order: 1
 {% assign groups = "Faculty|Graduate Students|Undergraduate Research Assistants|Interns|Alumni" | split: "|" %}
 {% for g in groups %}
   {% assign ms = site.data.members | where: "group", g %}
+  {% if g == "Undergraduate Research Assistants" %}<div class="members-pair">{% endif %}
   {% if ms.size > 0 %}
+{% if g == "Undergraduate Research Assistants" or g == "Interns" %}<div class="members-pair-col">{% endif %}
 <h2 class="members-group">{{ g }}</h2>
 {% if g == "Faculty" %}
   {% for m in ms %}
@@ -57,7 +59,9 @@ nav_order: 1
   {% endfor %}
 </div>
 {% endif %}
+{% if g == "Undergraduate Research Assistants" or g == "Interns" %}</div>{% endif %}
   {% endif %}
+  {% if g == "Interns" %}</div>{% endif %}
 {% endfor %}
 
 ## Join Our Lab

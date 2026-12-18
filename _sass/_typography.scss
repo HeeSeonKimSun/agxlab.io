@@ -183,9 +183,22 @@ footer {
 
 .members-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(190px, 1fr));
-  gap: 2rem 1.5rem;
+  grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+  gap: 2rem 1rem;
   margin: 1.5rem 0 1rem;
+}
+
+// Two small groups side by side (Undergraduate Research Assistants | Interns)
+.members-pair {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0 2rem;
+}
+
+@media (max-width: 575px) {
+  .members-pair {
+    grid-template-columns: 1fr;
+  }
 }
 
 .member {
