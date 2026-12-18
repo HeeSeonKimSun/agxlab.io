@@ -236,6 +236,13 @@ footer {
 
   .members-row {
     grid-template-columns: 1fr 1fr;
+    gap: 0 1rem;
+  }
+}
+
+@media (max-width: 575px) {
+  .members-row .members-group {
+    font-size: 1rem;
   }
 }
 
