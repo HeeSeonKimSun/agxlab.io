@@ -7,7 +7,10 @@ nav: true
 nav_order: 2
 ---
 
-{% assign items = site.data.projects | where_exp: "p", "p.draft != true" | where_exp: "p", "p.group != 'screenings'" | sort: "start" | reverse %}
+{% assign visible = site.data.projects | where_exp: "p", "p.draft != true" | where_exp: "p", "p.group != 'screenings'" | sort: "start" | reverse %}
+{% assign pinned = visible | where: "pin", true %}
+{% assign rest = visible | where_exp: "p", "p.pin != true" %}
+{% assign items = pinned | concat: rest %}
 
 ## Selected Projects and Collaborations
 

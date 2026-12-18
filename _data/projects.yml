@@ -32,15 +32,17 @@
   people: "Team Dadaism: Soeun Kim, Yuju Min, Sofiya, Yejin Son, Cheolhun Jang"
   description: International collaborative animation seminar in which student teams from seven art schools each produced a chapter of one omnibus film, working to another team's soundtrack. The Chung-Ang University team was led by the lab's PI.
 
-- title: Future Concept Mobility Collaboration
-  start: 2026-04-18
+- title: "LINK 2035: Future Concept Mobility with NEXEN Tire"
+  start: 2026-04-01
+  pin: true
   group: research
   period: 2026
-  status: ongoing
+  status: completed
   kind: University–industry collaboration
-  partners: NEXEN Tire
+  partners: NEXEN Tire Design Innovation Part, Industrial Design at Chung-Ang University
   people: Hee Seon Kim, Jeong Min Won, Chae Rin Kim, Weijie Lu
-  description: Next-generation mobility systems encompassing autonomous robotics, user-inclusive vehicles, and a cross-domain mobility ecosystem.
+  url: https://news.cau.ac.kr/cms/FR_CON/BoardView.do?MENU_ID=10&CONTENTS_NO=&SITE_NO=5&BOARD_SEQ=1&BBS_SEQ=9949
+  description: "A future mobility project set in 2035, when autonomous and shared vehicles have removed the driver's seat, asking what new role the wheel can play. The team proposed three concepts: CIVIC LINK, X-LINK, and DRIVE LINK. The lab's PI was responsible for the video production and future mobility scenarios."
 
 - title: Martian Chronicle
   start: 2024-04-12
@@ -114,66 +116,6 @@
   people: Hee Seon Kim
   description: Invited exhibition presenting research-based interactive animation and media installation integrating spatial experience and collective emotion.
 
-- title: Invited Screening
-  start: 2021-11-25
-  group: media
-  period: 2021
-  status: completed
-  kind: Invited screening
-  partners: Chitrakatha International Festival, National Institute of Design (NID), India
-  people: Hee Seon Kim
-  description: Invited screening of an animated short exploring rhythm, perception, and affective response in visual storytelling.
-
-- title: Wadang-Tang Tung-Tung
-  start: 2020-12-20
-  group: media
-  period: 2020–2021
-  status: completed
-  kind: Installation
-  partners: Buk Seoul Museum of Art, Seoul
-  people: Hee Seon Kim
-  description: Interactive sound- and motion-based installation exploring collective words from artists with spatial experience in animation.
-
-- title: Ultrashorts Project
-  start: 2020-09-22
-  group: media
-  period: 2020
-  status: completed
-  kind: Project collaboration
-  partners: Samsung R&D Bangalore × National Institute of Design, India
-  people: Hee Seon Kim
-  description: The affective and cognitive dimensions of ultra-short-form media, focusing on rhythm, perception, and emotional response in short interactive content.
-
-- title: Four Seasons
-  start: 2019-06-01
-  group: media
-  period: 2019
-  status: completed
-  kind: Media facade
-  partners: Korea Creative Content Agency (KOCCA)
-  people: Hee Seon Kim
-  description: An interactive public media work transforming environmental data into emotional color mapping and dynamic architectural projection.
-
-- title: Retrospect Future
-  start: 2017-09-01
-  group: media
-  period: 2017
-  status: completed
-  kind: Collaborative exhibition
-  partners: Seoul Biennale of Architecture & Urbanism × Yonsei University
-  people: Hee Seon Kim
-  description: Collaborative exhibition examining memory and urban cognition through spatial storytelling and immersive visualization.
-
-- title: Butterfly Lover
-  start: 2015-06-01
-  group: media
-  period: 2015
-  status: completed
-  kind: Interactive orchestra project
-  partners: Royal College of Music, UK
-  people: Hee Seon Kim
-  description: A cross-modal performance research project integrating emotional sonification, visual animation, and participatory audience interaction.
-
 - title: Evaluator
   start: 2023-01-01
   group: media
@@ -183,35 +125,6 @@
   partners: Korea Creative Content Agency (KOCCA), Ministry of Culture, Sports and Tourism
   people: Hee Seon Kim
   description: Evaluator for national content programmes.
-
-- title: Jury
-  start: 2021-01-01
-  group: media
-  period: 2018, 2021
-  status: completed
-  kind: Service
-  partners: Indie-AniFest, Korea
-  people: Hee Seon Kim
-  description: Jury member for the Korean Independent Animation Film Festival, in 2018 and 2021.
-
-- title: Final Jury
-  start: 2017-11-01
-  group: media
-  period: 2017
-  status: completed
-  kind: Service
-  partners: National Institute of Design (NID), India
-  people: Hee Seon Kim
-  description: Final jury member for the Chitrakatha International Film Festival.
-
-- title: The River
-  start: 2015-01-01
-  group: media
-  period: 2015
-  status: completed
-  kind: Animated short
-  people: Hee Seon Kim
-  description: An animated short selected and screened at festivals in fifteen countries, with jury awards in Austria, India, and Korea. Sight and Sound (British Film Institute) selected it as Best Indie Animation of 2015, and it entered the BFI animation film collection.
 
 - title: NEXEN Tire Media Wall Screening
   start: 2026-04-20

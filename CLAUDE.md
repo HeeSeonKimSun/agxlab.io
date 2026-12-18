@@ -16,7 +16,7 @@
 - **영문 전용.** 사이트 본문·데이터·bib에 한국어를 넣지 않는다(교수님 지시, 2026-08-30).
   단 하나의 예외: 홈 부제 맨 앞의 "정서 게임 경험 연구실"(교수님 요청, 같은 날). 이 한 줄은 지우지 말 것.
 - PI의 이전 작업(2015~2025 전시·상영·협업)은 교수님 결정(8/30)으로 `_data/projects.yml` 하단 블록에 함께 둔다(페이지 설명에 "Entries before 2023 are earlier works by the PI" 명시). `/pi/` 페이지는 삭제.
-- 진행 중인 건(넥센·서울대 협업 등)은 한 문장 수준으로만 쓰고 예산·상대 이름·저널명을 적지 않는다. 과장 금지. **넥센은 내용 비공개**: 교수님이 준 한 문장("NEXEN, Future Concept Mobility Collaboration, next-generation mobility systems encompassing autonomous robotics, user-inclusive vehicles, and a cross-domain mobility ecosystem") 외에 산출물·주관 부서·일정·예산을 적지 않는다.
+- 진행 중인 건(넥센·서울대 협업 등)은 한 문장 수준으로만 쓰고 예산·상대 이름·저널명을 적지 않는다. 과장 금지. **넥센은 내용 비공개**: 교수님이 준 한 문장("NEXEN, Future Concept Mobility Collaboration, next-generation mobility systems encompassing autonomous robotics, user-inclusive vehicles, and a cross-domain mobility ecosystem") 외에 산출물·주관 부서·일정·예산을 적지 않는다. (2026-12-18 교수님 지시로 완화: 12/16 중앙대 뉴스 기사로 공개된 LINK 2035와 콘셉트 3종·PI 역할까지는 Projects에 씀. 예산은 여전히 쓰지 않는다.)
 - research 페이지는 `papers.bib` 하나로 생성한다: 진행 중 항목(@misc, `abbr = {Ongoing}`/`{Submitted}`)과 논문을 섞어 `year` 내림차순 + `sortkey` 오름차순.
 - 뉴스 날짜는 공지일 기준(Jekyll은 미래 날짜 글을 빌드에서 뺀다). 예정 항목은 본문을 "Upcoming:"으로 시작한다.
 - 소식은 글자만 쓴다. 썸네일과 긴 설명은 메인의 Recent Projects & Publications에 둔다(교수님 지시, 2026-11-01). 메인에는 소식 7건이 나온다.
