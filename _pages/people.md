@@ -7,7 +7,7 @@ nav: true
 nav_order: 1
 ---
 
-{% assign groups = "Faculty|Graduate Students|Undergraduate Research Assistants|Alumni" | split: "|" %}
+{% assign groups = "Faculty|Graduate Students|Undergraduate Research Assistants|Interns|Alumni" | split: "|" %}
 {% for g in groups %}
   {% assign ms = site.data.members | where: "group", g %}
   {% if ms.size > 0 %}

@@ -1,6 +1,6 @@
 # Lab members. Add a new person by copying a block. Photos live in assets/img/members/ (square, ~480px JPG).
 # If there is no photo yet, leave out the `image` line and the page shows initials instead.
-# group must be one of: Faculty | Graduate Students | Undergraduate Research Assistants | Alumni
+# group must be one of: Faculty | Graduate Students | Undergraduate Research Assistants | Interns | Alumni
 # research: one line of research areas / interests (leave out until confirmed with the member)
 - name: Hee Seon Kim
   group: Faculty
@@ -37,31 +37,18 @@
   research: Level design for horror games
 
 - name: Chae Rin Kim
-  group: Undergraduate Research Assistants
-  role: Undergraduate Research Assistant
-  affiliation: Department of Game Contents and Animation, Chung-Ang University
+  group: Graduate Students
+  role: Master's Student
+  affiliation: Department of Applied Art and Technology, Graduate School, Chung-Ang University
   image: chaerin_kim.jpg
   research: Emotion in player reviews, expectation and experience gaps in games, human and AI text annotation
 
 - name: Xuanyu Liu
-  group: Undergraduate Research Assistants
-  role: Undergraduate Research Assistant
-  affiliation: Department of Game Contents and Animation, Chung-Ang University
+  group: Graduate Students
+  role: Master's Student
+  affiliation: Department of Applied Art and Technology, Graduate School, Chung-Ang University
   image: xuanyu_liu.jpg
   research: Environment layout and exploration in games, entrance discovery and curiosity, behavioral and physiological measures
-
-- name: Svitlana Chen
-  group: Undergraduate Research Assistants
-  role: Undergraduate Research Assistant
-  affiliation: Department of Game Contents and Animation, Chung-Ang University
-  image: svitlana_chen.jpg
-  research: Narrative animation and development
-
-- name: Weijie Lu
-  group: Undergraduate Research Assistants
-  role: Undergraduate Research Assistant
-  affiliation: Department of Game Contents and Animation, Chung-Ang University
-  image: weijie_lu.jpg
 
 - name: Yuju Min
   group: Undergraduate Research Assistants
@@ -71,8 +58,21 @@
   research: Cinematic development and design
 
 - name: Juyong Jeong
-  group: Undergraduate Research Assistants
+  group: Interns
   role: Intern
   affiliation: Department of Game Contents and Animation, Chung-Ang University
   image: juyong_jeong.jpg
   research: Narrative animation and development
+
+- name: Svitlana Chen
+  group: Alumni
+  role: Undergraduate Research Assistant
+  affiliation: Department of Game Contents and Animation, Chung-Ang University
+  image: svitlana_chen.jpg
+  research: Narrative animation and development
+
+- name: Weijie Lu
+  group: Alumni
+  role: Undergraduate Research Assistant
+  affiliation: Department of Game Contents and Animation, Chung-Ang University
+  image: weijie_lu.jpg
